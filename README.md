@@ -74,9 +74,9 @@ Over a structured 90-day data collection period, the honeypot successfully captu
 
 **Core Discoveries:**
 
-- **High-Volume Automated Threats:** The data overwhelmingly points to automated botnets utilizing brute-force credential stuffing, often executing dozens of requests per second from single nodes.
+- **Automated Brute Force:** The data points to automated brute-force tools: a single address sent more than 32,000 attempts.
 - **Top Targeted Credentials:** Attackers went almost exclusively after the `root` account, which was the target of 98% of all attempts. The passwords were far more varied: 32,718 different ones were tried, and the most common, `123456`, appeared only 31 times. This is consistent with large password lists rather than a handful of factory defaults.
-- **Global Distribution:** Threat actors are not localized. The interactive map visualizes attacks originating from highly distributed networks across Asia, Europe, and the Americas, highlighting the necessity of strict IP whitelisting and geo-blocking policies.
+- **Few Sources, Most of the Traffic:** Attempts came from 1,024 addresses in 76 countries, but six of them generated 97.5% of the traffic. Blocking a few aggressive sources would have removed almost all of it.
 
 ---
 
