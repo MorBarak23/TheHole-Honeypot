@@ -1,4 +1,4 @@
-# 🕳️ The Hole - Global SSH Threat Monitor
+# The Hole - Global SSH Threat Monitor
 
 ![Security](https://img.shields.io/badge/Security-Honeypot-red)
 ![Docker](https://img.shields.io/badge/Docker-Containerized-blue)
@@ -8,13 +8,13 @@
 
 An automated, containerized SSH honeypot deployed on AWS EC2, featuring a real-time SOC-style global threat monitoring dashboard.
 
-## 🎯 Project Objective
+## Project Objective
 
 This project was developed as a hands-on cybersecurity and DevSecOps portfolio piece. The goal was to design and deploy a secure, isolated environment capable of attracting, trapping, and analyzing real-world automated botnet attacks and brute-force attempts in real-time. It demonstrates practical application of **Network Security (iptables)**, **Containerization (Docker)**, **Cloud Infrastructure (AWS)**, and **Data Pipeline Automation**.
 
 ---
 
-## 🌍 Live Dashboard
+## Live Dashboard
 
 **[View the Live Global Threat Monitor Here](https://MorBarak23.github.io/TheHole-Honeypot/)**
 
@@ -22,7 +22,7 @@ _(Note: During the research time, the data is updated dynamically based on real-
 
 ---
 
-### 📸 Dashboard & Analytics
+### Dashboard & Analytics
 
 **Global Threat Map & Web Dashboard**  
 _Visualizing the geographic distribution of automated brute-force attacks and common data._  
@@ -36,7 +36,7 @@ _Data breakdown of the last 500 attempted attacks (we can see that the last 500+
 
 ---
 
-## 🛠️ Architecture & How It Works
+## Architecture & How It Works
 
 The system operates as a continuous, automated pipeline:
 
@@ -59,7 +59,7 @@ _Python extraction engine resolving attacker IP addresses in real-time._
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 - **Zero-Interference Logging:** Captures credentials and behavior without exposing the host OS to actual compromise.
 - **Rate-Limit Safe:** The processing engine dynamically paces API requests to avoid geolocation service blocks.
@@ -68,19 +68,19 @@ _Python extraction engine resolving attacker IP addresses in real-time._
 
 ---
 
-### 📊 Final Research Findings (3-Month Data Collection)
+### Final Research Findings (3-Month Data Collection)
 
 Over a structured 90-day data collection period, the honeypot successfully captured and analyzed **over 79,000 distinct unauthorized access attempts**.
 
 **Core Discoveries:**
 
 - **High-Volume Automated Threats:** The data overwhelmingly points to automated botnets utilizing brute-force credential stuffing, often executing dozens of requests per second from single nodes.
-- **Top Targeted Credentials:** The most frequently attempted combinations relied on factory defaults and weak strings. `123456`, `admin`, and `root` accounted for a massive percentage of all hits, proving that hardcoded or default IoT/server credentials remain the most exploited vulnerability on the public internet.
+- **Top Targeted Credentials:** Attackers went almost exclusively after the `root` account, which was the target of 98% of all attempts. The passwords were far more varied: 32,718 different ones were tried, and the most common, `123456`, appeared only 31 times. This is consistent with large password lists rather than a handful of factory defaults.
 - **Global Distribution:** Threat actors are not localized. The interactive map visualizes attacks originating from highly distributed networks across Asia, Europe, and the Americas, highlighting the necessity of strict IP whitelisting and geo-blocking policies.
 
 ---
 
-## 💻 Technology Stack
+## Technology Stack
 
 - **Infrastructure:** AWS EC2 (Ubuntu Linux)
 - **Security & Networking:** `iptables` (Port Forwarding/NAT), SSH Configuration
@@ -91,7 +91,7 @@ Over a structured 90-day data collection period, the honeypot successfully captu
 
 ---
 
-## 👨‍💻 About the Author
+## About the Author
 
 **Mor Barak**  
 _Engineering Student at Afeka College of Engineering_  
